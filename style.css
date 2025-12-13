@@ -1,0 +1,167 @@
+/* ---------------------------------------------------- */
+/* --- 1. BODY & CONTAINER LAYOUT --- */
+/* ---------------------------------------------------- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6; /* Latar Belakang Halus */
+    color: #333;
+    margin: 0;
+    padding: 20px 0;
+    /* Pusatkan konten di tengah layar */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Konten dimulai dari atas */
+    min-height: 100vh;
+}
+
+.container {
+    width: 95%;
+    max-width: 900px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px; /* Sudut lebih melengkung */
+    /* Bayangan halus, standar modern */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1); 
+}
+
+h1 {
+    color: #1a73e8; /* Biru Google - Terlihat profesional */
+    text-align: center;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e0e0e0; /* Garis pemisah halus */
+    font-weight: 600;
+}
+
+/* ---------------------------------------------------- */
+/* --- 2. TOMBOL UTAMA & AKSI --- */
+/* ---------------------------------------------------- */
+
+.btn-tambah {
+    display: inline-block;
+    padding: 10px 18px;
+    background-color: #34a853; /* Hijau untuk aksi Create */
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 500;
+    transition: background-color 0.3s;
+    margin-bottom: 25px;
+}
+.btn-tambah:hover {
+    background-color: #2e8b4e;
+}
+
+/* Tombol Aksi di dalam Tabel */
+.btn-aksi {
+    text-decoration: none;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 13px;
+    margin: 0 2px;
+    display: inline-block;
+}
+
+.btn-aksi.edit {
+    background-color: #fbbc05; /* Kuning/Gold */
+    color: #333;
+    border: 1px solid #fbbc05;
+}
+
+.btn-aksi.hapus {
+    background-color: #ea4335; /* Merah */
+    color: white;
+    border: 1px solid #ea4335;
+}
+
+
+/* ---------------------------------------------------- */
+/* --- 3. STYLING TABEL --- */
+/* ---------------------------------------------------- */
+
+.data-table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 14px;
+    border-radius: 8px; 
+    overflow: hidden; /* Penting untuk menjaga border radius */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05); /* Bayangan hanya pada tabel */
+}
+
+/* Header Tabel (Seperti bar biru di referensi Todo App) */
+.data-table th {
+    background-color: #1a73e8; 
+    color: white;
+    padding: 14px; /* Padding lebih besar agar nyaman */
+    text-align: left;
+    text-transform: uppercase;
+}
+
+.data-table td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid #f0f0f0; /* Garis pemisah baris sangat halus */
+}
+
+/* Warna selang-seling */
+.data-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+
+/* ---------------------------------------------------- */
+/* --- 4. STYLING FORM (tambah.php dan edit.php) --- */
+/* ---------------------------------------------------- */
+
+.form-data label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #555;
+}
+
+.form-data input[type="text"], 
+.form-data input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dcdcdc;
+    border-radius: 4px;
+    box-sizing: border-box; 
+    transition: border-color 0.3s;
+}
+
+.form-data input:focus {
+    border-color: #1a73e8; /* Border biru saat fokus */
+    box-shadow: 0 0 0 2px rgba(26, 115, 232, 0.2);
+    outline: none;
+}
+
+/* Tombol Submit di Form */
+.btn-submit {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-top: 30px;
+    border: none;
+    border-radius: 5px;
+    background-color: #1a73e8; /* Biru */
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #155bb3;
+}
+
+/* Perbedaan warna tombol untuk UPDATE di edit.php */
+.btn-submit.update {
+    background-color: #fbbc05; /* Kuning */
+    color: #333;
+}
+.btn-submit.update:hover {
+    background-color: #e0a800;
+}
