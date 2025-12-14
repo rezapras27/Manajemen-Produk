@@ -3,7 +3,6 @@ include 'koneksi.php';
 
 $id_produk = $_GET['id'];
 
-// --- TAHAP 1: LOAD DATA LAMA ---
 $query_ambil = "SELECT * FROM produk_busana WHERE id_produk='$id_produk'";
 $data_lama = mysqli_query($koneksi, $query_ambil);
 $produk = mysqli_fetch_assoc($data_lama); 
@@ -13,7 +12,6 @@ if (!$produk) {
     exit;
 }
 
-// --- TAHAP 2: PROSES UPDATE JIKA FORM DISUBMIT ---
 if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     $nama_baru = $_POST['nama_produk'];
     $ukuran_baru = $_POST['ukuran'];
@@ -50,7 +48,6 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         <a href="index.php">Batal</a>
         <br><br>
 
-        <!-- Menggunakan class standar .form-data -->
         <form method="POST" action="edit.php?id=<?php echo $id_produk; ?>" class="form-data">
             
             <label for="nama_produk">Nama Produk:</label>
@@ -65,7 +62,6 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             <label for="harga">Harga (Rp):</label>
             <input type="number" id="harga" name="harga" value="<?php echo htmlspecialchars($produk['harga']); ?>" required min="0">
 
-            <!-- Tombol submit dengan class update -->
             <button type="submit" name="submit" class="btn-submit update">Update Produk</button>
         </form>
     </div>
